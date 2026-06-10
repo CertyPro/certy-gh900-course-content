@@ -24,6 +24,6 @@ Official and trusted links for GH-900 study.
 
 ## Certy
 
-- Free GH-900 course and mock exam: https://certy.codedvisiondesign.co.uk
+- Free GH-900 course and mock exam: https://certy.pro
 - Student lab template: https://github.com/CertyPro/certy-gh900-student-lab-template
 - Collaboration sandbox: https://github.com/CertyPro/certy-gh900-collaboration-sandbox

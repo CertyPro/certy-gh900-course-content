@@ -21,7 +21,7 @@ video series. The hands-on practice lives in two companion repositories.
 ## How to use this course
 
 1. Take the free GH-900 course and mock exam on Certy:
-   https://certy.codedvisiondesign.co.uk
+   https://certy.pro
 2. Read the notes here and watch the videos (see [video-roadmap.md](video-roadmap.md)).
 3. Do the eight tasks in the student lab template.
 4. Make a real contribution in the collaboration sandbox.

@@ -3,7 +3,7 @@
 The full, weighted question bank and the timed mock exam live on the Certy
 platform, where answers are graded and explained:
 
-- Free GH-900 course and mock exam: https://certy.codedvisiondesign.co.uk
+- Free GH-900 course and mock exam: https://certy.pro
 
 The mock exam is weighted like the real GH-900 (35 questions, 70% to pass) so your
 practice score is a realistic signal.
